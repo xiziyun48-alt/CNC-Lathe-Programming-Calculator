@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Stepped lathe shaft profile -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M24,38 L44,38 L44,44 L66,44 L80,50 L80,58 L66,64 L44,64 L44,70 L24,70 Z" />
+    <!-- Centerline accent -->
+    <path
+        android:strokeColor="#FBBF24"
+        android:strokeWidth="2.5"
+        android:pathData="M18,54 L90,54" />
+    <!-- Turning tool tip -->
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M62,78 L72,64 L82,78 Z" />
+</vector>

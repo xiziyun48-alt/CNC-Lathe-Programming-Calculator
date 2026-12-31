@@ -1,0 +1,25 @@
+# Build & APK outputs (published via GitHub Releases)
+build/
+dist/
+*.apk
+*.idsig
+*.aab
+
+# Signing keystores (NEVER commit private keys)
+signing/
+*.jks
+*.keystore
+
+# Python & Node caches
+__pycache__/
+*.pyc
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Internal scratch notes
+螺纹与槽功能进度统计.md
