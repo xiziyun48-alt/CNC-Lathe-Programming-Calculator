@@ -1,17 +1,17 @@
-# 车工计算离线版（Chegong-calculate-android）
+# CNC Lathe Programming Calculator（车工计算离线版）
 
 > 面向数控车床现场加工的 **100% 纯离线 Android 车工计算、CNC 编程与 2D 刀路模拟应用**。  
 > 无联网权限 · 免登录 · 无会员 · 无广告 · 同时原生支持 **广数 GSK980TDc** 与 **凯恩帝 K1000T-Ci（G代码体系 A）** 双数控系统。
 
-[![Version](https://img.shields.io/badge/version-v5.0.0-0ea5e9)](https://github.com/xiziyun48-alt/Chegong-calculate-android/releases)
-[![Platform](https://img.shields.io/badge/Android-6.0%2B%20(API%2023%2B)-22c55e)](https://github.com/xiziyun48-alt/Chegong-calculate-android/releases)
+[![Version](https://img.shields.io/badge/version-v5.0.0-0ea5e9)](https://github.com/xiziyun48-alt/CNC-Lathe-Programming-Calculator/releases)
+[![Platform](https://img.shields.io/badge/Android-6.0%2B%20(API%2023%2B)-22c55e)](https://github.com/xiziyun48-alt/CNC-Lathe-Programming-Calculator/releases)
 [![License](https://img.shields.io/badge/license-MIT-f59e0b)](LICENSE)
 
 ---
 
 ## 安装下载
 
-前往 [Releases 页面](https://github.com/xiziyun48-alt/Chegong-calculate-android/releases) 下载最新已签名安装包 `chegong-calc-offline-v5.0.0.apk`（约 235 KB），拷贝到手机直接安装即可离线使用。
+前往 [Releases 页面](https://github.com/xiziyun48-alt/CNC-Lathe-Programming-Calculator/releases) 下载最新已签名安装包 `chegong-calc-offline-v5.0.0.apk`（约 235 KB），拷贝到手机直接安装即可离线使用。
 
 ---
 
